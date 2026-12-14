@@ -1,7 +1,8 @@
 #!/bin/bash
 # Fix image paths by converting relative paths to absolute paths
 
-ARCHIVE_DIR="/Users/jamie/dev/fffff.at-archive/archive"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ARCHIVE_DIR="$SCRIPT_DIR/../archive"
 
 echo "Fixing image paths to use absolute paths..."
 echo ""

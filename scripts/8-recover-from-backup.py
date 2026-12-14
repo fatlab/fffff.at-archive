@@ -17,7 +17,7 @@ from collections import defaultdict
 from typing import Dict, List, Set, Tuple
 
 # Configuration
-ARCHIVE_ROOT = Path("/Users/jamie/dev/fffff.at-archive")
+ARCHIVE_ROOT = Path(__file__).resolve().parent.parent
 MISSING_REPORT = ARCHIVE_ROOT / "archive/missing-images-report.txt"
 BACKUP_LIST = ARCHIVE_ROOT / "fffff.at-backup-all-files.txt"
 REMOTE_HOST = "dubtron"
@@ -63,7 +63,7 @@ def parse_missing_report() -> Tuple[Set[str], Dict[str, int]]:
             line = line.strip()
 
             # HTML file line
-            if line.startswith('/Users/jamie/dev/fffff.at-archive/'):
+            if line.startswith('archive/'):
                 current_html = line
 
             # Missing image reference line

@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 from typing import List, Set
 
-ARCHIVE_ROOT = Path("/Users/jamie/dev/fffff.at-archive")
+ARCHIVE_ROOT = Path(__file__).resolve().parents[2]
 GOLD_DIR = ARCHIVE_ROOT / "archive/gold"
 
 # Wayback Machine URL patterns to clean

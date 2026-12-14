@@ -6,7 +6,7 @@ Deep clean ALL Wayback Machine references from gold archive.
 import re
 from pathlib import Path
 
-GOLD_DIR = Path("/Users/jamie/dev/fffff.at-archive/archive/gold")
+GOLD_DIR = Path(__file__).resolve().parents[2] / "archive" / "gold"
 
 # All Wayback patterns to clean
 PATTERNS = [

@@ -146,18 +146,19 @@ def analyze_media(archive_dir):
 
     print(f"\n{'='*60}\n")
 
-    # Save detailed reports
+    # Save detailed reports, with page paths relative to the repository root
+    repo_root = Path(archive_dir).parent
     with open('missing-images-report.txt', 'w') as f:
         f.write("MISSING LOCAL IMAGES\n")
         f.write("="*60 + "\n\n")
         for file, src in missing_images:
-            f.write(f"{file}\n  -> {src}\n\n")
+            f.write(f"{os.path.relpath(file, repo_root)}\n  -> {src}\n\n")
 
     with open('external-images-report.txt', 'w') as f:
         f.write("EXTERNAL IMAGE REFERENCES\n")
         f.write("="*60 + "\n\n")
         for file, src in external_images:
-            f.write(f"{file}\n  -> {src}\n\n")
+            f.write(f"{os.path.relpath(file, repo_root)}\n  -> {src}\n\n")
 
     print("Detailed reports saved:")
     print("  - missing-images-report.txt")

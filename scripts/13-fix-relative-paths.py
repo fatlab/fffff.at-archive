@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
-ARCHIVE_ROOT = Path("/Users/jamie/dev/fffff.at-archive/archive")
+ARCHIVE_ROOT = Path(__file__).resolve().parent.parent / "archive"
 
 
 def calculate_depth(filepath: Path) -> int:

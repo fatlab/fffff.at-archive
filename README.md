@@ -16,7 +16,7 @@ This repository contains a complete toolkit to:
 6. **Catalog** external content (7,166 links, 268 videos)
 7. **Generate** comprehensive reports on archive status
 
-**Result:** A fully self-contained archive that works offline with zero broken links.
+**Result:** A self-contained archive that works offline. Some links are still broken because their targets were never recovered; see `archive/missing-images-report.txt` and `reports/root-absolute-links-missing.txt`.
 
 **Key Features:**
 - ✅ **Makefile interface** - Simple `make` commands for all tasks
@@ -31,7 +31,7 @@ This repository contains a complete toolkit to:
 
 ```bash
 # Required
-python3 --version  # 3.7+
+python3 --version  # 3.10+
 wget --version
 make --version
 
