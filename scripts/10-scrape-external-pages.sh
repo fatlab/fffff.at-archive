@@ -2,9 +2,10 @@
 # Comprehensively scrape all external pages we link to
 # Downloads complete working copies including CSS, images, JS, and videos
 
-ARCHIVE_DIR="/Users/jamie/dev/fffff.at-archive/archive"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ARCHIVE_DIR="$SCRIPT_DIR/../archive"
 EXTERNAL_DIR="$ARCHIVE_DIR/external-pages"
-EXTERNAL_LINKS="/Users/jamie/dev/fffff.at-archive/external-links.txt"
+EXTERNAL_LINKS="$SCRIPT_DIR/../external-links.txt"
 
 mkdir -p "$EXTERNAL_DIR"
 

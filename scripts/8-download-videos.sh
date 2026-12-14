@@ -1,7 +1,8 @@
 #!/bin/bash
 # Download YouTube and Vimeo videos using yt-dlp
 
-ARCHIVE_DIR="/Users/jamie/dev/fffff.at-archive/archive"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ARCHIVE_DIR="$SCRIPT_DIR/../archive"
 VIDEO_DIR="$ARCHIVE_DIR/archived-videos"
 
 mkdir -p "$VIDEO_DIR/youtube"

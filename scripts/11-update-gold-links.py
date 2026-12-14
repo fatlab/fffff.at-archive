@@ -6,7 +6,7 @@ Update all gold.fffff.at links to /gold across the archive.
 import re
 from pathlib import Path
 
-ARCHIVE_ROOT = Path("/Users/jamie/dev/fffff.at-archive/archive")
+ARCHIVE_ROOT = Path(__file__).resolve().parent.parent / "archive"
 
 # Patterns to replace
 REPLACEMENTS = [
