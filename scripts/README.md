@@ -48,7 +48,15 @@ python3 5-manual-recovery.py
 ```bash
 # Update all gold.fffff.at links to local /gold
 python3 11-update-gold-links.py
+
+# Point listing pagination at the listing's own pages
+python3 14-fix-pagination-links.py
+
+# Make /files, /fuckflickr and /gold links relative, so they work under /fffff.at-archive/
+python3 15-fix-root-absolute-links.py
 ```
+
+**Note:** Run scripts 14 and 15 after any script that rewrites links (4, 6, 11, 13).
 
 ### Phase 5: Reports & Verification
 
@@ -130,6 +138,8 @@ python3 4-fix-broken-links.py
 python3 13-fix-relative-paths.py  # Always after 4!
 python3 8-recover-from-backup.py
 python3 11-update-gold-links.py
+python3 14-fix-pagination-links.py
+python3 15-fix-root-absolute-links.py
 python3 11-update-reports.py
 ```
 
