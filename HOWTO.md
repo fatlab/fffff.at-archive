@@ -100,7 +100,7 @@ Makes the archive fully self-contained:
 
 ### System Tools
 - `wget` (usually pre-installed on macOS/Linux)
-- Python 3.10+
+- Python 3.11.5+
 - `git` (for version control)
 
 ### Python Packages

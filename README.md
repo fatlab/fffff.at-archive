@@ -31,7 +31,7 @@ This repository contains a complete toolkit to:
 
 ```bash
 # Required
-python3 --version  # 3.10+
+python3 --version  # 3.11.5+
 wget --version
 make --version
 
